@@ -20,4 +20,4 @@ Blend a [juice foam base](https://www.amazingfoodmadeeasy.com/info/modernist-rec
 
 Refrigerate for several hours to hydrate. Split equally by weight. Leave A flat and whip B to peaks. Spread each on a 20 × 25 cm patch of silicone baking mat. Dry at 150°F (66°C), checking from hour 2 until dry all the way through. Cool. Compare with a plain tortilla chip immediately and after 10 minutes.
 
-**Pass** if the foam survives pickup, snaps cleanly and keeps crunching after the first crack. If it turns to dust, try a little cooked corn masa next. For each sheet, divide its calories including seasoning by the number of whole Dorito footprints it yields. Count broken pieces as lost yield.
+**Pass** if the foam survives pickup, snaps cleanly and keeps crunching after the first crack. If it turns to dust, try a little cooked corn masa next. For each uniformly seasoned sheet, multiply kcal per gram of finished crisp by the average weight of a Dorito-sized piece. Track breakage separately.
