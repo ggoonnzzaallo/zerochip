@@ -14,9 +14,17 @@ One [Nacho Cheese Dorito](https://smartlabel.pepsico.info/028400516464-0022-en-U
 
 [Tracked WOW! sales halved from 1998 to 2001](https://www.mrt.com/news/article/Frito-Lay-Chips-Pulled-Off-Shelves-7827992.php). The [FDA dropped the warning in 2003](https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?id=68FR46363&set=FinalRules). Frito-Lay [renamed the line Light in 2004 and reportedly retired it in 2016](https://www.mentalfloss.com/history/historys-greatest-flops).
 
-[Rowdy](https://rowdysnacks.com/pages/launchwaitlist) uses [EPG](https://www.expresscheckout.co/p/the-blurred-line-between-candy-and) and comes in at about [6.7 kcal per Nacho Cheese chip](https://www.stack3d.com/2026/11/rowdy-tortilla-chips/) or 7.3 kcal per Dorito’s weight. [Snacklins Nacho](https://snacklins.com/products/nacho) is an airy, corn-free texture reference.
+[Rowdy](https://rowdysnacks.com/pages/launchwaitlist) uses [EPG](https://www.expresscheckout.co/p/the-blurred-line-between-candy-and) and comes in at about [6.7 kcal per Nacho Cheese chip](https://www.stack3d.com/2026/11/rowdy-tortilla-chips/) or 7.3 kcal per Dorito’s weight. [Snacklins Nacho](https://snacklins.com/products/nacho) is an airy, corn-free texture reference. The [100 kcal label](https://www.wholefoodsmarket.com/grocery/product/snacklins-nacho-veggie-crisps-b08ndldt7l) gives ~4 kcal per crisp but ~9.1 kcal per Dorito’s weight. The pieces are lighter. Check the bag for the serving count.
 
-## First test — does air make it crunch?
+## First test with groceries from Whole Foods or Safeway
+
+Can a very light chip still have a satisfying crunch? Try [Ocean’s Halo rice paper at Whole Foods](https://www.wholefoodsmarket.com/grocery/product/oceans-halo-oceans-halo-organic-spring-roll-rice-wraps-42-oz-b0bqcbh6cl) or [Blue Dragon at Safeway](https://www.safeway.com/shop/pd/blue-dragon-spring-roll-wrappers-4-7-oz/960160195). Use a tortilla chip as a size guide.
+
+1. [Microwave one whole dry sheet](https://mypureplants.com/fried-rice-paper-chips/) on a microwave-safe plate without oil. At 800 W, check at 30 seconds. Watch for scorching. Let it cool.
+2. Photograph it from above beside the reference chip. Compare three matching pieces for corner strength, snap and crunch after 10 minutes.
+3. Estimate plain kcal per chip as **kcal per sheet × chip footprint ÷ puffed sheet footprint**, assuming even puffing. Ocean’s Halo lists 70 kcal for two sheets. To hit 2 kcal plain, one sheet needs to cover at least 17.5 Dorito footprints. Count seasoning separately.
+
+## Later test with specialty ingredients
 
 Keep the original thin-sheet idea. A 1.5 mm wet layer of 2% agar across 20 cm² leaves just 0.06 g of solids. Expect a [fragile film](https://www.mdpi.com/2073-4360/11/12/1952). [Plain cellulose](https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-352.pdf) is insoluble and [gelatin](https://knoxgelatine.com/products) adds calories. F50 can bind the sheet and stabilize air bubbles.
 
@@ -26,4 +34,4 @@ Refrigerate for several hours to hydrate. Split equally by weight. Leave A flat 
 
 **Test three matching pieces per sheet.** Can you pick each up by a corner? Does it snap cleanly and keep crunching after the first crack? If both crumble, halve the spread area next time.
 
-**Estimate per chip** using the final dry area. With a sample 20 cm² footprint and [2 kcal/g for soluble gums](https://www.fda.gov/media/134505/download), each plain chip would be ~0.93 kcal at 500 cm² per sheet or ~1.85 kcal if the sheet shrinks to 250 cm². Trace an actual chip to replace the sample area. Count oil and seasoning too.
+**For the tomato sheets**, estimate per chip using the final dry area. With a sample 20 cm² footprint and [2 kcal/g for soluble gums](https://www.fda.gov/media/134505/download), each plain chip would be ~0.93 kcal at 500 cm² per sheet or ~1.85 kcal if the sheet shrinks to 250 cm². Trace an actual chip to replace the sample area. Count oil and seasoning too.
