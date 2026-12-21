@@ -8,16 +8,22 @@ Can we get a tortilla chip’s crunch with very little digestible material? Zero
 
 ## One Dorito as the benchmark
 
-One [Nacho Cheese Dorito](https://smartlabel.pepsico.info/028400516464-0022-en-US/index.html) averages **13.6 kcal and 2.55 g** (150 kcal per 28 g, about 11 chips). Report **kcal per Dorito-sized chip**, including seasoning. Match a whole chip’s footprint and judge crunch separately. A lighter structure is welcome.
+One [Nacho Cheese Dorito](https://smartlabel.pepsico.info/028400516464-0022-en-US/index.html) averages **13.6 kcal and 2.55 g** (150 kcal per 28 g, about 11 chips). Report **kcal per Dorito-sized chip**, including seasoning. Match a whole chip’s footprint and judge crunch separately. Aim for **≤2 kcal per finished chip** in the first trial.
 
 [WOW! Nacho Cheesier](https://www.uh.edu/af-auxiliary-services/vending/_docs/nutrition-canteen.pdf#page=1) worked out to **~8.1 kcal at the same weight**. The historical sheet lists 90 kcal per ounce without a chip count. [Olestra](https://pubmed.ncbi.nlm.nih.gov/1515040/) replaced frying oil. Carbs still supplied about 6.5 kcal of those 8.1.
 
 [Tracked WOW! sales halved from 1998 to 2001](https://www.mrt.com/news/article/Frito-Lay-Chips-Pulled-Off-Shelves-7827992.php). The [FDA dropped the warning in 2003](https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?id=68FR46363&set=FinalRules). Frito-Lay [renamed the line Light in 2004 and reportedly retired it in 2016](https://www.mentalfloss.com/history/historys-greatest-flops).
 
-## Proposed test — does air make it crunch?
+[Rowdy](https://rowdysnacks.com/pages/launchwaitlist) uses [EPG](https://www.expresscheckout.co/p/the-blurred-line-between-candy-and) and comes in at about [6.7 kcal per Nacho Cheese chip](https://www.stack3d.com/2026/11/rowdy-tortilla-chips/) or 7.3 kcal per Dorito’s weight. [Snacklins Nacho](https://snacklins.com/products/nacho) is an airy, corn-free texture reference.
+
+## First test — does air make it crunch?
+
+Keep the original thin-sheet idea. A 1.5 mm wet layer of 2% agar across 20 cm² leaves just 0.06 g of solids. Expect a [fragile film](https://www.mdpi.com/2073-4360/11/12/1952). [Plain cellulose](https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-352.pdf) is insoluble and [gelatin](https://knoxgelatine.com/products) adds calories. F50 can bind the sheet and stabilize air bubbles.
 
 Blend a [juice foam base](https://www.amazingfoodmadeeasy.com/info/modernist-recipes/more/cherry-whipped-methocel-foam-recipe) using 200 mL cold [low-sodium tomato juice](https://www.campbells.com/products/tomato-juice/low-sodium-tomato-juice/), 2.0 g food-grade [F50 hydroxypropyl methylcellulose](https://www.roquette.com/food-nutrition/product-catalog/methoceltm-f50) and 0.3 g xanthan. The original uses cherry juice. Tomato may dry chewy.
 
-Refrigerate for several hours to hydrate. Split equally by weight. Leave A flat and whip B to peaks. Spread each on a 20 × 25 cm patch of silicone baking mat. Dry at 150°F (66°C), checking from hour 2 until dry all the way through. Cool. Compare with a plain tortilla chip immediately and after 10 minutes.
+Refrigerate for several hours to hydrate. Split equally by weight. Leave A flat and whip B to peaks for up to 10 minutes. Spread each on a 20 × 25 cm patch of silicone baking mat. Dry at 150°F (66°C), checking from hour 2 until dry all the way through. Cool. Compare with a plain tortilla chip immediately and after 10 minutes.
 
-**Pass** if the foam survives pickup, snaps cleanly and keeps crunching after the first crack. If it turns to dust, try a little cooked corn masa next. For each uniformly seasoned sheet, multiply kcal per gram of finished crisp by the average weight of a Dorito-sized piece. Track breakage separately.
+**Test three matching pieces per sheet.** Can you pick each up by a corner? Does it snap cleanly and keep crunching after the first crack? If both crumble, halve the spread area next time.
+
+**Estimate per chip** using the final dry area. With a sample 20 cm² footprint and [2 kcal/g for soluble gums](https://www.fda.gov/media/134505/download), each plain chip would be ~0.93 kcal at 500 cm² per sheet or ~1.85 kcal if the sheet shrinks to 250 cm². Trace an actual chip to replace the sample area. Count oil and seasoning too.
