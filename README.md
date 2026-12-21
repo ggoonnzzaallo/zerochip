@@ -2,7 +2,7 @@
 
 Can we get a tortilla chip’s crunch with very little digestible material? Zero calories is the goal. No batch has been tested yet.
 
-[Track A kitchen guide](Zerochip-Kitchen.pdf) · [Four grocery recipes](#first-trials-with-groceries-from-whole-foods-or-safeway) · [Track B snap test](#track-b-methylcellulose-snap-test)
+[Track A kitchen guide](Zerochip-Kitchen.pdf) · [Four grocery recipes](#first-trials-with-groceries-from-whole-foods-or-safeway) · [Track B A4C guide](Zerochip-Snap-Test.pdf) · [Track B instructions](#track-b-methylcellulose-snap-test)
 
 ## What’s worth testing
 
@@ -94,7 +94,7 @@ Test three cooled pieces per version. Lift one by a corner, bite another and sav
 
 Can trapped air give a tiny amount of solid material a clean snap? Our first prototype uses water and methylcellulose alone. **This is a mechanical test. Do not taste the powder or dried pieces.**
 
-[Print the full-size template and scorecard](Zerochip-Snap-Test.pdf) at 100% on US Letter. Before buying anything, tape two pencils on the 30 mm center lines. Bridge them with a regular tortilla chip and press across its middle with a third parallel pencil. Record how it breaks. The chip is a qualitative reference because its shape differs from the samples.
+[Print the full-size template and scorecard](Zerochip-Snap-Test.pdf) at 100% on US Letter. For a baseline, tape two pencils on the 30 mm center lines. Bridge them with a regular tortilla chip and press across its middle with a third parallel pencil. Record how it breaks. The chip is a qualitative reference because its shape differs from the samples.
 
 ### Why methylcellulose?
 
@@ -102,17 +102,17 @@ Can trapped air give a tiny amount of solid material a clean snap? Our first pro
 
 [EFSA’s review, sections 4.1.1 and 4.1.2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7009359/) found that gut microbes can ferment ordinary powdered cellulose. Methylcellulose (E461) showed little evidence of fermentation. The human recovery study was small and used a solution or gel. **Zero metabolizable energy remains unproven.**
 
-### Materials for 12 samples
+### A4C run 1 · Find a structure that snaps
 
-- 2.0 g [food-grade A4C methylcellulose](https://modernistpantry.com/products/methocel-a4c-food-grade.html) and 98.0 g water. A4C is an optional specialty purchase outside the grocery list. Leave out oil, seasoning, juice and other binders.
-- Scale reading to 0.1 g, heatproof cup, narrow mixing vessel, whisk or electric mixer, spatula, parchment, baking sheet, oven, ruler, timer, tape and three pencils.
+[Print the three-page A4C guide](Zerochip-Snap-Test.pdf). Page 2 is the full-size pattern. The **50 g pack lasts 25 mixes** at 2 g each. Run 1 uses one mix. The tray only needs 36 g of wet mix, but the extra volume lets a whisk reach the liquid.
 
-### Procedure
+**Materials** · 2.0 g [food-grade Methocel A4C](https://modernistpantry.com/products/methocel-a4c-food-grade.html), 30.0 g hot water, 68.0 g ice-cold water, an external ice bath, a scale readable to 0.1 g, thermometer, small stainless steel mixing cup, straight-sided beaker, spoon, electric whisk, spatula, baking parchment, sheet pan, oven, timer, ruler, tape and three pencils. Keep the first tray plain.
 
-1. **Hydrate.** [Disperse the powder in hot water and cool it to hydrate](https://www.amazingfoodmadeeasy.com/info/modernist-ingredients/more/methylcellulose). Try whisking it gradually into 30 g of hot water (about 85°C / 185°F), then stir in 68 g of ice-cold water. Cover and chill for several hours until smooth and bubble-free. Check for lumps.
-2. **Lay out.** Trace the 12 rectangles and row labels on the underside of parchment. Remove the printout. Cut the parchment into separate squares for weighing. Each marked 50 × 40 mm rectangle is a **20 cm² proxy**. Heat the oven to 175°F (80°C).
-3. **Control the mass.** Set aside about 25 g as the flat control. Mark the remaining liquid level in a straight-sided vessel. Whip it until the volume roughly doubles or stops increasing. Log the time and expansion. If no foam holds, record that result before drying.
-4. **Cast.** Tare the scale with each parchment square. Weigh the portions below, spread gently to the marked edges and place on the baking sheet. Make three per row.
+1. **Disperse hot.** Prewarm the metal cup, empty it, dry it and tare. Measure 30.0 g water at 90–95°C (194–203°F) in the cup. Remove from heat. Stir steadily while sprinkling in 2.0 g A4C over about 30 seconds. Scrape the sides. Stir until uniformly wet. A cloudy slurry is expected. Avoid airborne dust and hot splashes.
+2. **Hydrate cold.** Stir in 68.0 g ice-cold water. Set the cup in an ice bath. Keep bath water out of the mix. Stir gently while cooling. Once the mix reaches **0–5°C (32–41°F)**, keep it there and stir gently for **30 minutes**. Wipe the outside dry. Check for 100.0 g net and replace any evaporated water with cold water. Let bubbles settle cold. Proceed when smooth, with no dry cores. [METHOCEL handbook, hot/cold method](https://cms.chempoint.com/ic/IndustrialCellulosics/media/IndustrialCellulosics/methocel-technical-handbook.pdf?ext=.pdf%2FMETHOCEL+Technical+Handbook#page=15).
+3. **Prepare the tray.** Preheat a conventional oven to **175°F (about 80°C)**. Trace twelve 50 × 40 mm rectangles on the back of parchment. Cut them apart with margins and label B1–B4, three each. Remove the printout. Each footprint is a 20 cm² proxy.
+4. **Flat controls first.** Reserve 25 g of the base for B1 and B3. Tare each parchment square, weigh the wet dose below to ±0.1 g and spread to the marked edges. Keep the remaining base chilled.
+5. **Whip and cast.** Mark the starting height of the remaining 75 g in a straight-sided beaker. Whisk at medium speed in 30-second bursts. Stop at twice the initial height or 5 minutes, whichever comes first. Log the time and final height divided by starting height. If it stays nearly flat, record a failed foam. Immediately weigh B2 and B4 by mass, spreading gently without crushing bubbles. Interleave the four groups on the tray.
 
 | Row | Structure | Wet mix per piece | Nominal solids | Modeled kcal at 20 cm² |
 | --- | --- | ---: | ---: | ---: |
@@ -121,12 +121,41 @@ Can trapped air give a tiny amount of solid material a clean snap? Our first pro
 | B3 | Flat | 4.0 g | 80 mg | 0.16 |
 | B4 | Whipped | 4.0 g | 80 mg | 0.16 |
 
-5. **Dry and cool.** Dry at 175°F. Check and rotate the tray at 45 minutes, then check every 15 minutes. Stop when the samples release cleanly and have no wet centers. Stop sooner if browning starts. Cool for 10 minutes. Record actual length and width. A sample that tears during release counts as a failure.
-6. **Break by hand.** Use the pencil setup above. Lay the 50 mm dimension across the gap. Record whether each survives lifting and snaps cleanly, folds or crumbles. Mark pieces that shrink too much to bridge the supports. Discard the samples.
+6. **Dry.** Use the center rack. Rotate at 45 minutes and check every 15 minutes thereafter. Remove pieces individually once dry through and releasing cleanly. Stop if browning begins. Record elapsed time per piece. Cool each for 10 minutes. Measure its final length and width.
+7. **Test.** Lift by a corner, then bridge the 30 mm pencil gap along the long dimension. Press gently in the middle with the third pencil. Count a pass if it lifts intact and snaps cleanly. Log tears, bends, crumbling and excessive shrinkage separately. Discard all test material.
 
-**Decision.** Advance the lightest version with at least two clean snaps in three attempts after cooling. Compare B2 with B1 and B4 with B3. If a flat version works equally well, skip whipping. If all crumble, try more solids at the same footprint. If all bend, first check for residual moisture.
+**Pick the lightest row with at least 2 passes out of 3.** Prefer flat in a tie. Compare B1 with B2 and B3 with B4 to isolate air. Compare B1 with B3 and B2 with B4 to isolate the dose. These trial settings adapt a materials study to kitchen equipment. The handbook covers hydration only.
 
-**Energy.** The table uses the [US general factor for soluble nondigestible carbohydrates](https://www.law.cornell.edu/cfr/text/21/101.9) of 2 kcal/g as a planning assumption. For a Dorito-sized estimate, multiply each value by the reference chip area divided by the finished sample area. A kitchen test cannot measure energy absorbed by people.
+### A4C run 2 · Seasoning adhesion
+
+Make a fresh 2% mix. Repeat the winning weight, footprint, foam expansion, drying conditions and cooling period for all 12 pieces. Use three per row again. Keep salt out of the base because [electrolytes can shift thermal gelation](https://cms.chempoint.com/ic/IndustrialCellulosics/media/IndustrialCellulosics/methocel-technical-handbook.pdf?ext=.pdf%2FMETHOCEL+Technical+Handbook#page=26).
+
+**Smoky garlic** · Grind 2.0 g smoked paprika, 1.0 g garlic powder and 1.0 g fine salt together. Use a 0.01 g scale for 0.05 g doses. With a 0.1 g scale, divide 0.30 g of blend into six equal piles by eye. Do the same separately with 0.30 g fine salt and use three piles. Record those doses as approximate.
+
+| Row | Per piece | When to apply |
+| --- | --- | --- |
+| S1 | Plain | No coating |
+| S2 | 0.05 g fine salt | Dust the wet surface just after spreading |
+| S3 | 0.05 g smoky garlic | Dust the wet surface just after spreading |
+| S4 | 0.05 g smoky garlic | Dust the dry surface after 10 minutes of cooling |
+
+Dust one face only. Keep oil and mist out of this round. After S4 is coated, wait 60 seconds. Turn each sample face down over a clean contrasting plate and tap the back three times. Score visible fallout from 0 (none) to 3 (most). Repeat the bend test. Compare S3 and S4 for adhesion, and S1 with S2/S3 for any loss of snap. A 50 mg dusting outweighs a 40 mg film. If the coating weakens it, halve the dose to 25 mg before changing the base.
+
+**Taste flavor separately.** Use clean utensils and a separate portion of the spice blend on plain, ready-to-eat tortilla chips. Try 0.30 g across six and 0.60 g across another six. Never taste the A4C test pieces. For a separate culinary use of the powder, follow this [fully hydrated A4C mushroom noodle recipe](https://www.amazingfoodmadeeasy.com/info/modernist-recipes/more/methocel-a4c-instant-mushroom-noodles).
+
+### Change one thing at a time
+
+| Observation | Next test |
+| --- | --- |
+| Clumps with dry centers | Repeat the hot dispersion with a slower sprinkle. Start the 30-minute timer only once cold. |
+| Foam collapses before spreading | Keep the beaker cold and cast B2/B4 immediately. Log the actual expansion. |
+| Pieces fold | Give a matched set 15 more minutes at 175°F. Cool again for 10 minutes. |
+| All crumble or tear | Try 6.0 g wet at 2% on the same area. This increases nominal solids to 120 mg. |
+| Both light rows pass | Try 1.5 g wet at 2% for 30 mg solids. |
+| Want to isolate concentration | Compare 2.0 g at 2% with 1.6 g at 2.5% on flat samples. Both use 40 mg solids. For 2.5%, use 2.5 g A4C, 30.0 g hot and 67.5 g cold water. |
+| Winner loses snap while resting | Test fresh matching pieces after 10 vs 30 minutes in the same room. |
+
+**Energy.** The unseasoned B1–B4 table uses the [US general factor for soluble nondigestible carbohydrates](https://www.law.cornell.edu/cfr/text/21/101.9) of 2 kcal/g as a planning assumption. Salt adds no calories. Add about 0.11 kcal per piece if all 0.05 g of the [smoky blend](#smoky-garlic-seasoning) sticks. For a Dorito-sized estimate, multiply the seasoned value by the reference chip area divided by the finished sample area. A kitchen test cannot measure energy absorbed by people.
 
 **Before tasting.** The [US food-use provision for methylcellulose](https://www.law.cornell.edu/cfr/text/21/182.1480) covers specified material under good manufacturing practice. [FDA warnings about dry, swelling gums in medicines](https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/xhtml/CFR-2025-title21-vol4-sec201-319.html) flag a potential swallowing hazard. Get a qualified food scientist’s review of the dried form, swelling, disintegration and intended serving size before considering sensory testing. A snap result alone establishes none of those.
 
