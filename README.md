@@ -2,6 +2,8 @@
 
 Can we get a tortilla chip’s crunch with very little digestible material? Zero calories is the goal. No batch has been tested yet.
 
+[Open the kitchen guide](Zerochip-Kitchen.pdf) · [Jump to the four recipes](#first-trials-with-groceries-from-whole-foods-or-safeway)
+
 ## What’s worth testing
 
 [Palmer Luckey’s example](https://www.youtube.com/watch?v=_gLi2qavTKk&t=193s) was [paraffin cheese](https://www.startuparchive.org/p/palmer-luckey-on-the-three-companies-he-considered-starting-after-oculus). The useful idea is to design texture separately from nutrition. [Hydrocarbons can also become digestible fats](https://www.sciencedirect.com/science/article/pii/S0263876221004275). Keep [petroleum wax](https://www.law.cornell.edu/cfr/text/21/172.886) and [mineral oil](https://www.law.cornell.edu/cfr/text/21/172.878) out of kitchen trials.
@@ -18,21 +20,75 @@ One [Nacho Cheese Dorito](https://smartlabel.pepsico.info/028400516464-0022-en-U
 
 ## First trials with groceries from Whole Foods or Safeway
 
-Try three ways to get crunch without frying. The estimates below include a light coating of seasoning. All are untested.
+[Shopping list](#shopping-list) · [Double nori](#1-double-nori) · [Triple nori](#2-triple-nori) · [Egg whites](#3-egg-white-crisps) · [Rice paper](#4-puffed-rice-paper)
 
-| Base | What to do | Estimated kcal per seasoned piece |
-| --- | --- | ---: |
-| [Roasted sushi nori](https://www.wholefoodsmarket.com/grocery/product/9-sheets-pack-of-1-b01esbnfgc) | [Brush with water and press two sheets together](https://otakufood.com/crispy-nori-seaweed-chips/). Try three layers alongside them. Cut each stack into a 3 × 3 grid, then halve each square diagonally. Bake in a single layer at 250°F for about 20 min, until crisp. The third layer may need longer. | 1.2 for two layers, 1.8 for three, using 10 kcal per sheet and 18 triangles |
-| [Pasteurized liquid egg whites](https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-organic-cage-free-liquid-egg-whites-16-oz-b074h5m1pm) | Spread ½ tsp in each regular [silicone muffin cup](https://food4healthybones.com/recipes/egg-white-crisps/). Compare with 1 tsp in identical cups. Bake at 400°F. Check the thinner ones at 8 min and continue until fully cooked and crisp. | 1.5 for ½ tsp, 2.9 for 1 tsp, using 25 kcal per 3 tbsp |
-| [Ocean’s Halo rice paper](https://www.wholefoodsmarket.com/grocery/product/oceans-halo-oceans-halo-organic-spring-roll-rice-wraps-42-oz-b0bqcbh6cl) or [Blue Dragon](https://www.safeway.com/shop/pd/blue-dragon-spring-roll-wrappers-4-7-oz/960160195) | [Microwave a whole dry sheet](https://mypureplants.com/fried-rice-paper-chips/) on a microwave-safe plate. At 800 W, check at 30 seconds. Watch for scorching. | 2.1 if a 35 kcal Ocean’s Halo sheet covers 18 Dorito footprints after puffing |
+Run the two nori stacks together at 250°F. Raise the oven to 400°F for the egg whites. Microwave the rice paper last. Allow about an hour plus a 10-minute crunch check. These are untested variations on the recipes linked below.
 
-**Check size after cooking.** Photograph each cooled sample beside the same Dorito from directly above. If sizes differ, multiply the estimate by the Dorito’s area divided by the sample’s area, assuming even thickness and seasoning. Test three pieces each. Can they survive a corner lift, snap cleanly and stay crisp for 10 minutes?
+### Shopping list
+
+- [ ] **5 full-size sheets** of plain [roasted sushi nori](https://www.wholefoodsmarket.com/grocery/product/9-sheets-pack-of-1-b01esbnfgc) from one pack. Skip the small oiled snack sheets.
+- [ ] **3 tbsp (45 mL)** of [pasteurized liquid egg whites](https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-organic-cage-free-liquid-egg-whites-16-oz-b074h5m1pm).
+- [ ] **1 dry spring roll wrapper** from a pack of [Ocean’s Halo](https://www.wholefoodsmarket.com/grocery/product/oceans-halo-oceans-halo-organic-spring-roll-rice-wraps-42-oz-b0bqcbh6cl) or [Blue Dragon](https://www.safeway.com/shop/pd/blue-dragon-spring-roll-wrappers-4-7-oz/960160195). Keep a spare for a second try.
+- [ ] **2 g smoked paprika, 1 g garlic powder, 1 g fine salt.** No added oil, dairy or nutritional yeast.
+- [ ] **One whole Dorito** for size, or a similar plain dairy-free tortilla chip as a proxy.
+
+**Shared gear** · Kitchen scale, small bowl, measuring spoons, timer, oven mitts, cooling rack and a phone or ruler. The extra tools for each experiment are listed below.
 
 ### Smoky garlic seasoning
 
-Grind 2 g smoked paprika, 1 g garlic powder and 1 g fine salt. Use **1 g of this mix across 18 pieces**. That adds about **0.12 kcal per piece** if all of it sticks, using [USDA values for plain paprika and garlic powder](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg02.pdf). [US labels can round under 5 kcal per serving to zero](https://www.law.cornell.edu/cfr/text/21/101.9).
+Mix the paprika, garlic powder and salt thoroughly. Divide the powder into four equal piles on a dry plate, **one 1 g pile per experiment**. For the egg trial only, divide its pile into thirds and use two. If your scale struggles with small weights, mix 10 g paprika, 5 g garlic powder and 5 g salt, weigh out 4 g of the blend and save the rest.
 
-Dust the damp nori before baking or stir the powder into the egg whites. Try a dry dusting on the puffed rice paper first. Keep a plain piece of each to check whether seasoning changes the crunch.
+At 1 g per 18 matching pieces, seasoning adds about **0.12 kcal per piece** if it all sticks. This uses [USDA values for plain paprika and garlic powder](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg02.pdf). [US labels can round under 5 kcal per serving to zero](https://www.law.cornell.edu/cfr/text/21/101.9).
+
+### 1. Double nori
+
+**Materials** · 2 nori sheets, 1 tsp water to brush from, 1 g seasoning, pastry brush, kitchen scissors, parchment and a sheet pan. Makes 18 triangles.
+
+1. Heat the oven to **250°F (120°C)**. Line the pan. Lay one sheet flat and brush on just enough water to make it tacky. Avoid puddles.
+2. Align the second sheet and press from the center to the edges. Lightly dampen the top and dust evenly with seasoning.
+3. Cut into a 3 × 3 grid. Halve each square diagonally. Spread the 18 triangles in one layer with gaps.
+4. [Bake for about 20 minutes](https://otakufood.com/crispy-nori-seaweed-chips/). Check at 15 minutes. Cool a test piece briefly. If it bends, bake another 2 minutes and check again. Cool on a rack.
+
+### 2. Triple nori
+
+**Materials** · 3 nori sheets, 2 tsp water to brush from, 1 g seasoning, pastry brush, kitchen scissors, parchment and a sheet pan. Makes 18 triangles.
+
+1. Heat the oven to **250°F (120°C)**. Line the pan. Lightly brush the first sheet with water, press the second on, then repeat for the third. Press out air pockets.
+2. Lightly dampen the top. Dust with seasoning. Cut a 3 × 3 grid and halve each square diagonally.
+3. Space the pieces in a single layer. Keep the two- and three-layer triangles on separate sides of the pan or on labeled trays.
+4. Check at **20 minutes**. Break a cooled test piece. If the middle is leathery, dry in 2-minute increments. Cool on a rack. Compare its snap with the two-layer chip and note any peeling.
+
+### 3. Egg-white crisps
+
+**Materials** · 3 tbsp pasteurized liquid egg whites, two thirds of a 1 g seasoning pile, ½ tsp and 1 tsp measures, 12 regular silicone muffin cups rated for 400°F and a supporting tray. Makes 6 thin and 6 thick rounds.
+
+1. Heat the oven to **400°F (205°C)**. Set the cups on the tray. Stir the whites gently to avoid foam.
+2. Put **½ tsp** in each of six cups and **1 tsp** in each of the other six. Tilt to coat equal-size bases. Sprinkle one third of the original pile over each group of six so the dose per chip stays the same.
+3. [Bake until fully set, dry and lightly golden](https://food4healthybones.com/recipes/egg-white-crisps/). Start checking at **8 minutes**, then every 1–2 minutes. The thicker ones may take 15–20 minutes. Remove each group as it finishes. [Cook egg dishes to 160°F (71°C)](https://www.foodsafety.gov/blog/salmonella-and-eggs).
+4. Cool for 2 minutes before peeling out. Move to the rack. Compare the thin and thick rounds separately. Note whether each snaps or just folds.
+
+### 4. Puffed rice paper
+
+**Materials** · 1 whole dry rice paper wrapper, 1 g seasoning, a microwave and a microwave-safe plate large enough for the sheet.
+
+1. Place the dry wrapper flat on the plate. Leave it dry and unseasoned for puffing.
+2. [At 800 W, check at 30 seconds](https://mypureplants.com/fried-rice-paper-chips/). If the microwave is more powerful or its wattage is unknown, check at 15 seconds. Stay by the microwave.
+3. If clear, hard patches remain, add 5 seconds at a time until puffy and opaque. Stop if browning starts. Let it cool. Discard any hard, unpuffed sections.
+4. Photograph the whole puffed sheet next to your reference chip before breaking it. Dust both sides with the seasoning, then break into comparable pieces. Note how much powder falls off.
+
+### Compare the chips
+
+Test three cooled pieces per version. Lift one by a corner, bite another and save the third for 10 minutes at room temperature. Rate the snap now and later from 1 (bends) to 5 (clean, loud crunch). Record any powder left behind.
+
+| Test | Estimated kcal per seasoned piece | Assumption |
+| --- | ---: | --- |
+| Double nori | 1.2 | 10 kcal per sheet, 18 triangles |
+| Triple nori | 1.8 | Same sheets and cuts |
+| Thin egg white | 1.5 | 25 kcal per 3 tbsp, ½ tsp per round |
+| Thick egg white | 2.9 | 1 tsp per round |
+| Rice paper | 2.1 | One 35 kcal sheet covers 18 Dorito footprints after puffing |
+
+**Report kcal per Dorito-sized chip.** Take a top-down photo with both pieces on the same plane. Multiply the piece estimate by the Dorito’s area divided by the cooked piece’s area. For rice paper, divide **(kcal per wrapper + 2.24 kcal for the seasoning)** by the number of Dorito footprints the whole puffed sheet covers. Use your package label. These estimates assume even thickness, even puffing and full seasoning retention.
 
 ## Later test with specialty ingredients
 
