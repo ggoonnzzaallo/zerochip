@@ -2,7 +2,7 @@
 
 Can we get a tortilla chip’s crunch with very little digestible material? Zero calories is the goal. No batch has been tested yet.
 
-[Open the kitchen guide](Zerochip-Kitchen.pdf) · [Jump to the four recipes](#first-trials-with-groceries-from-whole-foods-or-safeway)
+[Track A kitchen guide](Zerochip-Kitchen.pdf) · [Four grocery recipes](#first-trials-with-groceries-from-whole-foods-or-safeway) · [Track B snap test](#track-b-methylcellulose-snap-test)
 
 ## What’s worth testing
 
@@ -90,7 +90,49 @@ Test three cooled pieces per version. Lift one by a corner, bite another and sav
 
 **Report kcal per Dorito-sized chip.** Take a top-down photo with both pieces on the same plane. Multiply the piece estimate by the Dorito’s area divided by the cooked piece’s area. For rice paper, divide **(kcal per wrapper + 2.24 kcal for the seasoning)** by the number of Dorito footprints the whole puffed sheet covers. Use your package label. These estimates assume even thickness, even puffing and full seasoning retention.
 
+## Track B methylcellulose snap test
+
+Can trapped air give a tiny amount of solid material a clean snap? Our first prototype uses water and methylcellulose alone. **This is a mechanical test. Do not taste the powder or dried pieces.**
+
+[Print the full-size template and scorecard](Zerochip-Snap-Test.pdf) at 100% on US Letter. Before buying anything, tape two pencils on the 30 mm center lines. Bridge them with a regular tortilla chip and press across its middle with a third parallel pencil. Record how it breaks. The chip is a qualitative reference because its shape differs from the samples.
+
+### Why methylcellulose?
+
+[Ge et al. (2026)](https://doi.org/10.1016/j.carbpol.2026.125231) whipped a 2% methylcellulose solution and oven-dried it into a foam with **99.28% porosity**. They studied protective materials. The study did not test snack texture, swallowing or calories. The home procedure below uses a different grade and equipment. Its settings are experimental.
+
+[EFSA’s review, sections 4.1.1 and 4.1.2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7009359/) found that gut microbes can ferment ordinary powdered cellulose. Methylcellulose (E461) showed little evidence of fermentation. The human recovery study was small and used a solution or gel. **Zero metabolizable energy remains unproven.**
+
+### Materials for 12 samples
+
+- 2.0 g [food-grade A4C methylcellulose](https://modernistpantry.com/products/methocel-a4c-food-grade.html) and 98.0 g water. A4C is an optional specialty purchase outside the grocery list. Leave out oil, seasoning, juice and other binders.
+- Scale reading to 0.1 g, heatproof cup, narrow mixing vessel, whisk or electric mixer, spatula, parchment, baking sheet, oven, ruler, timer, tape and three pencils.
+
+### Procedure
+
+1. **Hydrate.** [Disperse the powder in hot water and cool it to hydrate](https://www.amazingfoodmadeeasy.com/info/modernist-ingredients/more/methylcellulose). Try whisking it gradually into 30 g of hot water (about 85°C / 185°F), then stir in 68 g of ice-cold water. Cover and chill for several hours until smooth and bubble-free. Check for lumps.
+2. **Lay out.** Trace the 12 rectangles and row labels on the underside of parchment. Remove the printout. Cut the parchment into separate squares for weighing. Each marked 50 × 40 mm rectangle is a **20 cm² proxy**. Heat the oven to 175°F (80°C).
+3. **Control the mass.** Set aside about 25 g as the flat control. Mark the remaining liquid level in a straight-sided vessel. Whip it until the volume roughly doubles or stops increasing. Log the time and expansion. If no foam holds, record that result before drying.
+4. **Cast.** Tare the scale with each parchment square. Weigh the portions below, spread gently to the marked edges and place on the baking sheet. Make three per row.
+
+| Row | Structure | Wet mix per piece | Nominal solids | Modeled kcal at 20 cm² |
+| --- | --- | ---: | ---: | ---: |
+| B1 | Flat | 2.0 g | 40 mg | 0.08 |
+| B2 | Whipped | 2.0 g | 40 mg | 0.08 |
+| B3 | Flat | 4.0 g | 80 mg | 0.16 |
+| B4 | Whipped | 4.0 g | 80 mg | 0.16 |
+
+5. **Dry and cool.** Dry at 175°F. Check and rotate the tray at 45 minutes, then check every 15 minutes. Stop when the samples release cleanly and have no wet centers. Stop sooner if browning starts. Cool for 10 minutes. Record actual length and width. A sample that tears during release counts as a failure.
+6. **Break by hand.** Use the pencil setup above. Lay the 50 mm dimension across the gap. Record whether each survives lifting and snaps cleanly, folds or crumbles. Mark pieces that shrink too much to bridge the supports. Discard the samples.
+
+**Decision.** Advance the lightest version with at least two clean snaps in three attempts after cooling. Compare B2 with B1 and B4 with B3. If a flat version works equally well, skip whipping. If all crumble, try more solids at the same footprint. If all bend, first check for residual moisture.
+
+**Energy.** The table uses the [US general factor for soluble nondigestible carbohydrates](https://www.law.cornell.edu/cfr/text/21/101.9) of 2 kcal/g as a planning assumption. For a Dorito-sized estimate, multiply each value by the reference chip area divided by the finished sample area. A kitchen test cannot measure energy absorbed by people.
+
+**Before tasting.** The [US food-use provision for methylcellulose](https://www.law.cornell.edu/cfr/text/21/182.1480) covers specified material under good manufacturing practice. [FDA warnings about dry, swelling gums in medicines](https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/xhtml/CFR-2025-title21-vol4-sec201-319.html) flag a potential swallowing hazard. Get a qualified food scientist’s review of the dried form, swelling, disintegration and intended serving size before considering sensory testing. A snap result alone establishes none of those.
+
 ## Later test with specialty ingredients
+
+This tomato foam is an optional flavor experiment. The juice adds calories, so it belongs outside the zero-energy test.
 
 Keep the original thin-sheet idea. A 1.5 mm wet layer of 2% agar across 20 cm² leaves just 0.06 g of solids. Expect a [fragile film](https://www.mdpi.com/2073-4360/11/12/1952). [Plain cellulose](https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-352.pdf) is insoluble and [gelatin](https://knoxgelatine.com/products) adds calories. F50 can bind the sheet and stabilize air bubbles.
 
